@@ -1,11 +1,10 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "window_days": 30,
   "commits": 163,
   "active_days": 11,
   "streak_days": 9,
   "spark": [
-    11,
     5,
     53,
     0,
@@ -30,7 +29,8 @@
     50,
     51,
     24,
-    38
+    38,
+    0
   ],
   "repos": [
     {
