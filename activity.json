@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "window_days": 30,
-  "commits": 176,
-  "active_days": 13,
+  "commits": 168,
+  "active_days": 12,
   "streak_days": 9,
   "spark": [
     53,
@@ -36,7 +36,7 @@
     {
       "name": "Private repos",
       "url": null,
-      "count": 176,
+      "count": 168,
       "private": true
     }
   ]
