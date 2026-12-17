@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16",
+  "generated_at": "2026-12-17",
   "window_days": 30,
-  "commits": 140,
+  "commits": 127,
   "active_days": 11,
   "streak_days": 9,
   "spark": [
@@ -30,13 +30,13 @@
     24,
     38,
     13,
-    21
+    23
   ],
   "repos": [
     {
       "name": "Private repos",
       "url": null,
-      "count": 140,
+      "count": 127,
       "private": true
     }
   ]
